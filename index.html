@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Partho — Portfolio</title>
+<link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;700;800&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- ====== HERO ====== -->
+<section class="hero" id="home">
+  <div id="force-field-bg"></div>
+  <div class="overlay"></div>
+  <div class="content">
+    <nav>
+      <div class="logo">
+        <div class="logo-ring"><div class="logo-dot"></div></div>
+        <span class="logo-name">Partho</span>
+      </div>
+      <div class="nav-pills">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact ↗</a>
+      </div>
+      <div class="hamburger" onclick="toggleMenu()">
+        <span></span><span></span><span></span>
+      </div>
+    </nav>
+
+    <div class="mobile-menu" id="mobileMenu">
+      <a href="#home" onclick="toggleMenu()">Home</a>
+      <a href="#about" onclick="toggleMenu()">About</a>
+      <a href="#contact" onclick="toggleMenu()">Contact</a>
+    </div>
+
+    <div class="hero-center">
+      <p class="tag">Portfolio — 2026</p>
+      <h1 class="heading">
+        <span class="line1">Hey, I'm</span>
+        <span class="shiny">Partho.</span>
+      </h1>
+      <p class="desc">A passionate learner exploring the world of code and design — building things one project at a time.</p>
+      <div class="actions">
+        <div class="btn-spin-wrapper spin-pink">
+          <a href="#about" class="btn-primary">Know More <span class="arr">→</span></a>
+        </div>
+        <div class="btn-spin-wrapper spin-red">
+          <a href="#contact" class="btn-ghost">Contact Me</a>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="scroll-hint">
+    <span>Scroll</span>
+    <div class="scroll-line"></div>
+  </div>
+</section>
+
+<!-- ====== ABOUT ====== -->
+<section class="about-section" id="about">
+  <div class="about-container">
+    <div class="section-label reveal">About Me</div>
+    <div class="about-grid">
+      <div class="about-left">
+        <h2 class="about-heading reveal">I'm a learner<br>on a <span class="highlight">mission.</span></h2>
+        <p class="about-text reveal">Hi, I'm Partho — a passionate self-taught developer just starting my journey in the world of code and design. I believe in learning by building, and this portfolio is proof of that.</p>
+        <p class="about-text reveal">I'm currently exploring HTML, CSS, and JavaScript — and loving every bit of it. My goal is to build beautiful, functional websites that make people say "wow."</p>
+        <div class="status-card reveal">
+          <div class="status-dot"></div>
+          <span>Currently learning & building</span>
+        </div>
+      </div>
+      <div class="about-right">
+        <div class="skills-grid">
+          <div class="skill-card reveal">
+            <div class="skill-icon">🌐</div>
+            <div class="skill-name">HTML</div>
+            <div class="skill-level">Learning</div>
+            <div class="skill-bar"><div class="skill-fill" data-width="60%"></div></div>
+          </div>
+          <div class="skill-card reveal">
+            <div class="skill-icon">🎨</div>
+            <div class="skill-name">CSS</div>
+            <div class="skill-level">Learning</div>
+            <div class="skill-bar"><div class="skill-fill" data-width="50%"></div></div>
+          </div>
+          <div class="skill-card reveal">
+            <div class="skill-icon">⚡</div>
+            <div class="skill-name">JavaScript</div>
+            <div class="skill-level">Beginner</div>
+            <div class="skill-bar"><div class="skill-fill" data-width="30%"></div></div>
+          </div>
+          <div class="skill-card reveal">
+            <div class="skill-icon">🎯</div>
+            <div class="skill-name">UI Design</div>
+            <div class="skill-level">Exploring</div>
+            <div class="skill-bar"><div class="skill-fill" data-width="40%"></div></div>
+          </div>
+        </div>
+        <div class="fun-facts reveal">
+          <div class="fact">
+            <span class="fact-num">1+</span>
+            <span class="fact-label">Projects Built</span>
+          </div>
+          <div class="fact-divider"></div>
+          <div class="fact">
+            <span class="fact-num">100%</span>
+            <span class="fact-label">Passion</span>
+          </div>
+          <div class="fact-divider"></div>
+          <div class="fact">
+            <span class="fact-num">∞</span>
+            <span class="fact-label">Curiosity</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ====== CONTACT ====== -->
+<section class="contact-section" id="contact">
+  <div class="contact-container">
+    <div class="section-label reveal">Get In Touch</div>
+    <div class="contact-grid">
+      <div class="contact-left">
+        <h2 class="contact-heading reveal">Let's <span class="highlight">connect.</span></h2>
+        <p class="contact-text reveal">Whether you want to collaborate, say hi, or just have a chat — I'm always open to connecting with new people!</p>
+        <div class="social-links">
+          <a href="https://www.facebook.com/share/1EM1PFZMET/" target="_blank" class="social-card reveal">
+            <div class="social-icon fb-icon">f</div>
+            <div class="social-info"><span class="social-name">Facebook</span><span class="social-handle">Partho</span></div>
+            <span class="social-arrow">→</span>
+          </a>
+          <a href="https://www.instagram.com/partho_dada" target="_blank" class="social-card reveal">
+            <div class="social-icon ig-icon">✦</div>
+            <div class="social-info"><span class="social-name">Instagram</span><span class="social-handle">@partho_dada</span></div>
+            <span class="social-arrow">→</span>
+          </a>
+          <a href="https://wa.me/8801970560642" target="_blank" class="social-card reveal">
+            <div class="social-icon wa-icon">✉</div>
+            <div class="social-info"><span class="social-name">WhatsApp</span><span class="social-handle">+880 1970 560642</span></div>
+            <span class="social-arrow">→</span>
+          </a>
+          <a href="mailto:bpartho265@gmail.com" class="social-card reveal">
+            <div class="social-icon gm-icon">@</div>
+            <div class="social-info"><span class="social-name">Gmail</span><span class="social-handle">bpartho265@gmail.com</span></div>
+            <span class="social-arrow">→</span>
+          </a>
+        </div>
+      </div>
+      <div class="contact-right reveal">
+        <form class="contact-form" onsubmit="sendMessage(event)">
+          <div class="form-group">
+            <label>Your Name</label>
+            <input type="text" id="senderName" placeholder="What's your name?" required>
+          </div>
+          <div class="form-group">
+            <label>Your Email</label>
+            <input type="email" id="senderEmail" placeholder="your@email.com" required>
+          </div>
+          <div class="form-group">
+            <label>Message</label>
+            <textarea id="message" placeholder="What's on your mind?" rows="5" required></textarea>
+          </div>
+          <button type="submit" class="btn-send">Send Message <span class="arr">→</span></button>
+          <div id="formStatus" class="form-status"></div>
+        </form>
+      </div>
+    </div>
+  </div>
+  <div class="footer"><p>Made with ❤️ by Partho • 2026</p></div>
+</section>
+
+<script src="script.js"></script>
+</body>
+</html>
